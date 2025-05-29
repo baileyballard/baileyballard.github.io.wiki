@@ -1,3 +1,5 @@
 Welcome to the baileyballard.github.io wiki!
 
 FRED API KEY: d1ddb8f826d9b698fbd807230c63455e
+
+Chat api: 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
